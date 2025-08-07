@@ -1,0 +1,33 @@
+
+body {
+  margin: 0;
+  font-family: 'Cairo', sans-serif;
+  background-color: #000;
+  color: #a8d8ff;
+  overflow-x: hidden;
+}
+header {
+  text-align: center;
+  padding: 50px;
+  background-color: rgba(0, 0, 30, 0.8);
+}
+header h1 {
+  color: #4fc3ff;
+  font-size: 3rem;
+}
+main {
+  padding: 40px 20px;
+}
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: rgba(0, 0, 30, 0.8);
+}
+#particles-js {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+}
